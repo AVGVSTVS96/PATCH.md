@@ -1,3 +1,5 @@
+> Moved to [AVGVSTVS96/autofork](https://github.com/AVGVSTVS96/autofork/tree/main/apps/spec) (`apps/spec`). This repo is archived.
+
 # PATCH.md
 
 **A spec for defining agent-healable source patches in markdown**
